@@ -46,8 +46,14 @@ La empresa vendía por contacto directo y necesitaba un sitio que ordene su ofer
 
 ```
 proinseg/
-├── index.html              # Sitio principal
+├── index.html              # Estructura del sitio principal
 ├── login.html              # Acceso al panel de administración
+├── css/
+│   ├── styles.css          # Estilos del sitio
+│   └── login.css           # Estilos del acceso al panel
+├── js/
+│   ├── main.js             # Lógica del sitio (cotizador, catálogo, animaciones)
+│   └── login.js            # Lógica del acceso al panel
 ├── backend/
 │   ├── productos.php       # API del catálogo (alta, edición y baja con sesión de admin)
 │   ├── login.php           # Inicio de sesión con bloqueo por intentos fallidos

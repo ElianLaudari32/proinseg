@@ -5,6 +5,7 @@ Registro de versiones de ProInSeg. Las fechas son aproximadas (mes) salvo que se
 ## [1.0] – dic 2026 (en evolución)
 
 ### Cambiado
+- Código reorganizado: el CSS y el JavaScript pasaron de estar dentro de los HTML a archivos propios en `css/` y `js/` (17/12/2026). No cambia el comportamiento del sitio.
 - Sitio reorganizado en cuatro secciones: kits para consorcios, kits para comercio y residencia, sistema CCTV y cámaras (7/12/2026).
 - Enfoque comercial hacia kits en comodato con abono mensual.
 - Sección "Ofertas" renombrada a "Kits destacados", sin leyendas de tiempo limitado.
