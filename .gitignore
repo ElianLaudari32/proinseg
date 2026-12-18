@@ -1,0 +1,15 @@
+# Credenciales y configuracion local (NUNCA subir)
+backend/config.php
+.env
+.env.*
+
+# Salida de build, dependencias y sistema
+dist/
+node_modules/
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Archivos de trabajo
+*.zip
+*.log
