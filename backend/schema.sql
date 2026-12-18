@@ -1,0 +1,28 @@
+DROP DATABASE IF EXISTS proinseg;
+CREATE DATABASE proinseg CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE proinseg;
+
+CREATE TABLE productos (
+  id VARCHAR(64) PRIMARY KEY,
+  categoria VARCHAR(64) NOT NULL,
+  grupo VARCHAR(128) NULL,
+  titulo VARCHAR(255) NOT NULL,
+  descripcion TEXT NOT NULL,
+  precio VARCHAR(64) NOT NULL,
+  img VARCHAR(255) NOT NULL,
+  wa VARCHAR(500) NOT NULL,
+  orden INT NOT NULL DEFAULT 0,
+  creado_en DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE admin_users (
+  id INT AUTO_INCREMENT PRIMARY KEY,
+  usuario VARCHAR(64) NOT NULL UNIQUE,
+  password_hash VARCHAR(255) NOT NULL
+);
+
+CREATE TABLE login_intentos (
+  usuario VARCHAR(64) PRIMARY KEY,
+  intentos INT NOT NULL DEFAULT 0,
+  bloqueado_hasta DATETIME NULL
+);
